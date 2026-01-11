@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "5808963313dcea87",
+    "type": "split",
+    "children": [
+      {
+        "id": "e2c2ef78452aea1f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5814a5fb58e5ac2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lectures/Lecture 01 - Welcome & Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 01 - Welcome & Notes"
+            }
+          },
+          {
+            "id": "7d8ca94bd2f6f3f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lectures/Lecture 02 - Studying & LLMs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 02 - Studying & LLMs"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a6088468ed71c18",
+    "type": "split",
+    "children": [
+      {
+        "id": "d5f601852ebc25eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e51e795e2bd25d1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0ebcee507e24a63a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2326ad2bc4a8eb22",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "94c411ec069e5bae",
+    "type": "split",
+    "children": [
+      {
+        "id": "3885bbf8a22241d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f00744fb7dbfb81",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Lectures/Lecture 01 - Welcome & Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lecture 01 - Welcome & Notes"
+            }
+          },
+          {
+            "id": "23508f9ae692874b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "7b883f3b425c1fa6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "38979554f2470cac",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "871bdc3b78279f58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-advanced-slides:Show Slide Preview": false
+    }
+  },
+  "active": "f5814a5fb58e5ac2",
+  "lastOpenFiles": [
+    "Lectures/Diagrams/Game Loop.canvas",
+    "Lectures/Lecture 01 - Welcome & Notes.md",
+    "Lectures/Lecture 02 - Studying & LLMs.md",
+    "Lectures/Diagrams",
+    "[U.S..md",
+    "[About.md",
+    "[Roundup.md",
+    "Welcome to MI 103 - Practical Computing for Media.md",
+    "Lectures",
+    "Untitled.base"
+  ]
+}
